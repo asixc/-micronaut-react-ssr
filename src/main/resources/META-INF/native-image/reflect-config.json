@@ -1,0 +1,13 @@
+[
+  {
+    "name": "io.micronaut.views.react.ReactViewsRenderer$RenderCallback",
+    "allDeclaredMethods": true,
+    "allPublicMethods": true,
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "io.micronaut.views.react.ReactViewsRenderer",
+    "allDeclaredMethods": true,
+    "allPublicMethods": true
+  }
+]

@@ -1,0 +1,12 @@
+micronaut:
+  views:
+    react:
+      server-bundle-path: classpath:views/ssr-components.mjs
+  router:
+    static-resources:
+      js:
+        mapping: /static/**
+        paths: classpath:views/static
+  executors:
+    blocking:
+      virtual: 'false'

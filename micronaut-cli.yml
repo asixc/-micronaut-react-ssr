@@ -1,0 +1,6 @@
+applicationType: default
+defaultPackage: dev.jotxee
+testFramework: junit
+sourceLanguage: kotlin
+buildTool: gradle_kotlin
+features: [email-template, gradle, http-client-test, jib, junit, kotlin, kotlin-application, ksp, kubernetes, logback, management, micronaut-aot, micronaut-build, micronaut-http-validation, netty-server, readme, rss, serialization-jackson, shade, static-resources, views-react, yaml, yaml-build]
