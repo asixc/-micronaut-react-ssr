@@ -1,0 +1,37 @@
+# OS
+Thumbs.db
+.DS_Store
+*.swp
+*.swo
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.project
+.settings
+.classpath
+.factorypath
+
+# Gradle
+.gradle/
+build/
+
+# Kotlin daemon
+.kotlin/
+
+# Node
+node_modules/
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# Docker
+docker-compose.override.yml
